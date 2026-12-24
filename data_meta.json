@@ -1,0 +1,268 @@
+{
+ "sources": [
+  {
+   "bureau": "kanto_shinetsu",
+   "domain": "医科",
+   "snapshot_id": "kanto_shinetsu/2026-12-16T100148",
+   "retrieved_on": "2026-12-16",
+   "datasets": [
+    {
+     "dataset_type": "medical_facilities",
+     "as_of_date": "2026-11-01",
+     "carried": false
+    },
+    {
+     "dataset_type": "medical_itemized",
+     "as_of_date": "2026-11-01",
+     "carried": false
+    }
+   ],
+   "last_confirmed_on": "2026-12-16"
+  },
+  {
+   "bureau": "kanto_shinetsu",
+   "domain": "薬局",
+   "snapshot_id": "kanto_shinetsu/2026-12-16T100148",
+   "retrieved_on": "2026-12-16",
+   "datasets": [
+    {
+     "dataset_type": "pharmacy_facilities",
+     "as_of_date": "2026-11-01",
+     "carried": false
+    }
+   ],
+   "last_confirmed_on": "2026-12-16"
+  },
+  {
+   "bureau": "hokkaido",
+   "domain": "医科",
+   "snapshot_id": "hokkaido/2026-12-16T100426",
+   "retrieved_on": "2026-12-16",
+   "datasets": [
+    {
+     "dataset_type": "medical_facilities",
+     "as_of_date": "2026-12-01",
+     "carried": false
+    },
+    {
+     "dataset_type": "medical_itemized",
+     "as_of_date": "2026-12-01",
+     "carried": false
+    }
+   ],
+   "last_confirmed_on": "2026-12-23"
+  },
+  {
+   "bureau": "hokkaido",
+   "domain": "薬局",
+   "snapshot_id": "hokkaido/2026-12-16T100426",
+   "retrieved_on": "2026-12-16",
+   "datasets": [
+    {
+     "dataset_type": "pharmacy_facilities",
+     "as_of_date": "2026-12-01",
+     "carried": false
+    }
+   ],
+   "last_confirmed_on": "2026-12-23"
+  },
+  {
+   "bureau": "tohoku",
+   "domain": "医科",
+   "snapshot_id": "tohoku/2026-12-16T100321",
+   "retrieved_on": "2026-12-16",
+   "datasets": [
+    {
+     "dataset_type": "medical_facilities",
+     "as_of_date": "2026-11-01",
+     "carried": false
+    },
+    {
+     "dataset_type": "medical_itemized",
+     "as_of_date": "2026-11-01",
+     "carried": false
+    }
+   ],
+   "last_confirmed_on": "2026-12-23"
+  },
+  {
+   "bureau": "tohoku",
+   "domain": "薬局",
+   "snapshot_id": "tohoku/2026-12-16T100321",
+   "retrieved_on": "2026-12-16",
+   "datasets": [
+    {
+     "dataset_type": "pharmacy_facilities",
+     "as_of_date": "2026-11-01",
+     "carried": false
+    }
+   ],
+   "last_confirmed_on": "2026-12-23"
+  },
+  {
+   "bureau": "tokaihokuriku",
+   "domain": "医科",
+   "snapshot_id": "tokaihokuriku/2026-12-24T183314",
+   "retrieved_on": "2026-12-24",
+   "datasets": [
+    {
+     "dataset_type": "medical_facilities",
+     "as_of_date": "2026-12-01",
+     "carried": true
+    },
+    {
+     "dataset_type": "medical_itemized",
+     "as_of_date": "2026-11-01",
+     "carried": false
+    }
+   ],
+   "last_confirmed_on": "2026-12-16"
+  },
+  {
+   "bureau": "tokaihokuriku",
+   "domain": "薬局",
+   "snapshot_id": "tokaihokuriku/2026-12-24T183314",
+   "retrieved_on": "2026-12-24",
+   "datasets": [
+    {
+     "dataset_type": "pharmacy_facilities",
+     "as_of_date": "2026-12-01",
+     "carried": true
+    }
+   ],
+   "last_confirmed_on": "2026-12-16"
+  },
+  {
+   "bureau": "kinki",
+   "domain": "医科",
+   "snapshot_id": "kinki/2026-12-18T093017",
+   "retrieved_on": "2026-12-18",
+   "datasets": [
+    {
+     "dataset_type": "medical_facilities",
+     "as_of_date": "2026-12-01",
+     "carried": false
+    },
+    {
+     "dataset_type": "medical_itemized",
+     "as_of_date": "2026-12-01",
+     "carried": true
+    }
+   ],
+   "last_confirmed_on": "2026-12-23"
+  },
+  {
+   "bureau": "kinki",
+   "domain": "薬局",
+   "snapshot_id": "kinki/2026-12-18T093017",
+   "retrieved_on": "2026-12-18",
+   "datasets": [
+    {
+     "dataset_type": "pharmacy_facilities",
+     "as_of_date": "2026-12-01",
+     "carried": true
+    }
+   ],
+   "last_confirmed_on": "2026-12-23"
+  },
+  {
+   "bureau": "chugokushikoku",
+   "domain": "医科",
+   "snapshot_id": "chugokushikoku/2026-12-16T100402",
+   "retrieved_on": "2026-12-16",
+   "datasets": [
+    {
+     "dataset_type": "medical_facilities",
+     "as_of_date": "2026-11-01",
+     "carried": false
+    },
+    {
+     "dataset_type": "medical_itemized",
+     "as_of_date": "2026-11-01",
+     "carried": false
+    }
+   ],
+   "last_confirmed_on": "2026-12-23"
+  },
+  {
+   "bureau": "chugokushikoku",
+   "domain": "薬局",
+   "snapshot_id": "chugokushikoku/2026-12-16T100402",
+   "retrieved_on": "2026-12-16",
+   "datasets": [
+    {
+     "dataset_type": "pharmacy_facilities",
+     "as_of_date": "2026-11-01",
+     "carried": false
+    }
+   ],
+   "last_confirmed_on": "2026-12-23"
+  },
+  {
+   "bureau": "shikoku",
+   "domain": "医科",
+   "snapshot_id": "shikoku/2026-12-09T100643",
+   "retrieved_on": "2026-12-09",
+   "datasets": [
+    {
+     "dataset_type": "medical_facilities",
+     "as_of_date": "2026-12-01",
+     "carried": false
+    },
+    {
+     "dataset_type": "medical_itemized",
+     "as_of_date": "2026-12-01",
+     "carried": false
+    }
+   ],
+   "last_confirmed_on": "2026-12-23"
+  },
+  {
+   "bureau": "shikoku",
+   "domain": "薬局",
+   "snapshot_id": "shikoku/2026-12-09T100643",
+   "retrieved_on": "2026-12-09",
+   "datasets": [
+    {
+     "dataset_type": "pharmacy_facilities",
+     "as_of_date": "2026-12-01",
+     "carried": false
+    }
+   ],
+   "last_confirmed_on": "2026-12-23"
+  },
+  {
+   "bureau": "kyushu",
+   "domain": "医科",
+   "snapshot_id": "kyushu/2026-12-24T183246",
+   "retrieved_on": "2026-12-24",
+   "datasets": [
+    {
+     "dataset_type": "medical_facilities",
+     "as_of_date": "2026-12-01",
+     "carried": true
+    },
+    {
+     "dataset_type": "medical_itemized",
+     "as_of_date": "2026-12-01",
+     "carried": false
+    }
+   ],
+   "last_confirmed_on": "2026-12-16"
+  },
+  {
+   "bureau": "kyushu",
+   "domain": "薬局",
+   "snapshot_id": "kyushu/2026-12-24T183246",
+   "retrieved_on": "2026-12-24",
+   "datasets": [
+    {
+     "dataset_type": "pharmacy_facilities",
+     "as_of_date": "2026-12-01",
+     "carried": true
+    }
+   ],
+   "last_confirmed_on": "2026-12-16"
+  }
+ ]
+}
